@@ -55,7 +55,8 @@ li{margin:7px 0;line-height:1.55}.note{text-align:center;color:#a99bd6;font-size
 <div class="stars" id="stars"></div><div class="wrap">
 <header class="sign"><span class="fw" style="left:16%;top:26px"></span><span class="fw" style="right:20%;top:18px;animation-delay:.9s"></span><span class="fw" style="left:44%;top:12px;animation-delay:1.7s"></span><div class="t101"></div>
 <h1>Frank AI 運營總部</h1><div class="sub"><span class="chair">董事長 王逸帆</span>・決策與批准</div><div class="sub">備份展示版・人物辦公室</div></header>
-<div class="marquee"><div>✦ 歡迎董事長回到總部 ✦ 姬紫月完善總部 ✦ 小醫仙照顧團隊 ✦ 各部門主動提案、董事長批准才執行 ✦ 今天也要把時間留給真正重要的事 ✦</div></div>
+<div class="marquee"><div>✦ 歡迎董事長回到總部 ✦ 6F 董事長專屬樓層啟用 ✦ 古薰兒秘書、美杜莎保鑣入座 ✦ 總部願景・邁向 101 層 ✦ 各部門主動提案、董事長批准才執行 ✦</div></div>
+<section class="panel"><h2>總部願景・邁向 101 層</h2><p>已開 6 層（6/101），一步一層往上蓋；不建空樓層，每一層都有人、有事、有進展。</p><div style="height:12px;background:#24104d;border:1px solid #6d4fc2;border-radius:999px;overflow:hidden"><div style="width:6%;height:100%;background:linear-gradient(90deg,#7b3ff2,#ffd97a)"></div></div></section>
 <main id="floors"></main>
 <section class="panel"><h2>投資研究與追蹤</h2>
 <p>市場與財務部負責追蹤市場、研究配置方向與檢視風險，適時提出調整策略，董事長批准才執行。私人投資金額、約定日期與帳戶資訊只留在 Muse 營運版，不放公開備份站。研究參考，不是投資建議。</p></section>
@@ -63,15 +64,18 @@ li{margin:7px 0;line-height:1.55}.note{text-align:center;color:#a99bd6;font-size
 <tr><td>07:15</td><td>每日小優化</td></tr><tr><td>08:00</td><td>Gmail 摘要</td></tr><tr><td>09:00</td><td>金剛經／心經正能量</td></tr>
 <tr><td>10:00</td><td>每日十大重要事件</td></tr><tr><td>14:21</td><td>台股盤後回報</td></tr><tr><td>21:30</td><td>海巡情報中心巡邏</td></tr></table></section>
 
-<p class="note">此為備份展示版，營運版在 Muse。點任一辦公室可看資訊卡。更新：2026-12-14</p></div>
+<p class="note">此為備份展示版，營運版在 Muse。點任一辦公室可看資訊卡。更新：2026-12-15</p></div>
 <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="card"><h3 id="mt"></h3><p id="mr"></p><p id="md"></p><button class="close" onclick="closeCard()">關閉</button></div></div>
 <script>
 const stars=document.getElementById('stars');for(let i=0;i<90;i++){const s=document.createElement('i');s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*2.5)+'s';stars.appendChild(s)}
 const F=[
-{t:'5F 領導層',s:'董事長置中・姬紫月左・小醫仙右',leader:1,o:[
-['姬紫月','策略・企劃・決策分析','ji','負責完善整個 Frank AI 運營總部，提出更新、新增、退役建議，董事長批准才執行。'],
-['董事長辦公室','王逸帆・決策與批准','bossP boss','總部最高決策席。所有提案、批准與重要決定，都回到董事長這裡。'],
-['小醫仙','照顧・心靈・健康與生活','xiao','負責照顧所有團隊成員，關心健康、心靈與生活品質，溫柔提醒、陪伴前進。']]},
+{t:'6F 董事長專屬樓層',s:'董事長大辦公室置中・秘書與保鑣同層',leader:1,o:[
+['秘書室・古薰兒','董事長秘書','staff4','協助董事長行程、待決事項與重要提醒，井井有條。'],
+['董事長辦公室','王逸帆・決策與批准','bossP boss','獨立專屬樓層的大辦公室，台北101落地窗與星空畫相伴。總部最高決策席，所有提案與重要決定都回到董事長這裡。'],
+['保鑣室・美杜莎','董事長私人保鑣','staff1','守護董事長與總部安全，留意資安與異常訊號。']]},
+{t:'5F 執行長樓層',s:'兩間同等大小的執行長大辦公室',o:[
+['姬紫月執行長辦公室','策略・企劃・決策分析','ji','負責完善整個 Frank AI 運營總部，提出更新、新增、退役建議，董事長批准才執行。'],
+['小醫仙執行長辦公室','照顧・心靈・健康與生活','xiao','負責照顧所有團隊成員，關心健康、心靈與生活品質，溫柔提醒、陪伴前進。']]},
 {t:'4F 企劃總監',s:'企劃與治理樓層',o:[
 ['企劃部・諸葛亮','企劃總監','staff5','主動提案總部更新、新增與退役，附理由、預期效果、風險與優先順序。'],
 ['人力資源部・荀彧','員工名冊・績效・招聘','staff4','管理員工名冊、獎勵績效與招聘大廳；人事異動需董事長確認，不自行刪除資料。'],
