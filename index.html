@@ -50,55 +50,90 @@ h1{margin:0;font-size:clamp(28px,7vw,46px);letter-spacing:2px;background:linear-
 li{margin:7px 0;line-height:1.55}.note{text-align:center;color:#a99bd6;font-size:13px}
 .modal{position:fixed;inset:0;background:#05030acc;display:none;align-items:center;justify-content:center;z-index:9;padding:18px}
 .modal.open{display:flex}.card{background:linear-gradient(180deg,#2c1a5c,#170b38);border:1px solid #ffd97a;border-radius:20px;max-width:430px;width:100%;padding:22px;box-shadow:0 0 34px #ffd97a44}
-.card h3{margin:0 0 8px;color:#ffd97a;font-size:24px}.card p{line-height:1.7;color:#eee7ff}.close{width:100%;padding:12px;border:0;border-radius:12px;background:#ffd97a;color:#24104d;font-weight:800;font-size:16px;cursor:pointer}
+.card h3{margin:0 0 8px;color:#ffd97a;font-size:24px}.card p{line-height:1.7;color:#eee7ff}.tall2{scale:1.1}.bossP{scale:1.22}
+.tank{position:relative;height:150px;border-radius:16px;overflow:hidden;background:linear-gradient(180deg,#0e4d7a,#08304f 70%,#06243c);border:1px solid #2e7fb8}
+.tank:before{content:"";position:absolute;inset:auto 0 0;height:26px;background:radial-gradient(60px 18px at 20% 100%,#2e8b6e,transparent),radial-gradient(80px 22px at 75% 100%,#1f6f5a,transparent)}
+.fish{position:absolute;width:44px;height:20px;border-radius:50%;animation:swim 16s linear infinite}
+.fish:before{content:"";position:absolute;right:-13px;top:2px;border:8px solid transparent;border-right:14px solid inherit}
+.fish:after{content:"";position:absolute;left:8px;top:6px;width:5px;height:5px;border-radius:50%;background:#06243c}
+.fish.f1{top:34px;background:#ffb347}.fish.f2{top:78px;background:#ff7aa8;animation-duration:21s;animation-delay:-7s;scale:.8}.fish.f3{top:108px;background:#7fd4ff;animation-duration:18s;animation-delay:-3s;scale:.65}
+@keyframes swim{0%{left:3%;transform:scaleX(1)}48%{left:86%;transform:scaleX(1)}50%{left:86%;transform:scaleX(-1)}98%{left:3%;transform:scaleX(-1)}100%{left:3%;transform:scaleX(1)}}
+.bubble{position:absolute;bottom:8px;width:8px;height:8px;border-radius:50%;border:1px solid #bfe9ff;opacity:.7;animation:rise 6s linear infinite}
+@keyframes rise{from{transform:translateY(0)}to{transform:translateY(-130px);opacity:0}}
+.doneBtn{background:#ffd97a;color:#24104d;border:0;border-radius:999px;padding:6px 14px;font-weight:800;cursor:pointer}
+.close{width:100%;padding:12px;border:0;border-radius:12px;background:#ffd97a;color:#24104d;font-weight:800;font-size:16px;cursor:pointer}
 </style></head><body>
 <div class="stars" id="stars"></div><div class="wrap">
 <header class="sign"><span class="fw" style="left:16%;top:26px"></span><span class="fw" style="right:20%;top:18px;animation-delay:.9s"></span><span class="fw" style="left:44%;top:12px;animation-delay:1.7s"></span><div class="t101"></div>
-<h1>Frank AI 運營總部</h1><div class="sub"><span class="chair">董事長 王逸帆</span>・決策與批准</div><div class="sub">備份展示版・人物辦公室</div></header>
-<div class="marquee"><div>✦ 歡迎董事長回到總部 ✦ 6F 董事長專屬樓層啟用 ✦ 古薰兒秘書、美杜莎保鑣入座 ✦ 總部願景・邁向 101 層 ✦ 詳細資料 18 區瘦身至 7 區 ✦ 諸葛亮後坐中間、郭嘉龐統前排 ✦ 小醫仙送花到健康與心靈部 ✦ 各部門主動提案、董事長批准才執行 ✦ 13 項部門提案全數建置 ✦ 冰箱食材靈感轉盤上線 ✦ 手機單手浮動入口上線 ✦ 發揮專業及創意 ✦ 待批提案直達・精簡卡片上線 ✦ 台灣半日小旅行靈感抽卡上線 ✦ 健康小島節氣天氣牌上線 ✦ 101層夢想電梯上線 ✦ 三國建模樣板上線 ✦</div></div>
+<h1>Frank AI 運營總部</h1><div class="sub"><span class="chair">董事長 王逸帆</span>・決策與批准</div><div class="sub">備份展示版・每人一間辦公室（29 間）</div></header>
+<div class="marquee"><div>✦ 歡迎董事長回到總部 ✦ 6F 董事長專屬樓層啟用 ✦ 古薰兒秘書、美杜莎保鑣入座 ✦ 總部願景・邁向 101 層 ✦ 詳細資料 18 區瘦身至 7 區 ✦ 諸葛亮後坐中間、郭嘉龐統前排 ✦ 小醫仙送花到健康與心靈部 ✦ 各部門主動提案、董事長批准才執行 ✦ 13 項部門提案全數建置 ✦ 冰箱食材靈感轉盤上線 ✦ 手機單手浮動入口上線 ✦ 發揮專業及創意 ✦ 待批提案直達・精簡卡片上線 ✦ 台灣半日小旅行靈感抽卡上線 ✦ 健康小島節氣天氣牌上線 ✦ 101層夢想電梯上線 ✦ 三國建模樣板上線 ✦ 董事長建模上線 ✦ 健康小島島主小醫仙建模上線 ✦ 每人一間辦公室・29 間全建完成 ✦ 建模高度統一・董事長最高 ✦ 海巡情報七日回顧簿上線 ✦ 提案對齊長期目標標記上線 ✦ 除息小教室卡上線 ✦ 總部大廳魚缸養成上線・魚兒持續游動 ✦ 今日最重要與晨報三行速讀整合 ✦ 異常可標記已處理 ✦</div></div>
 <section class="panel"><h2>總部願景・邁向 101 層</h2><p>已開 6 層（6/101），一步一層往上蓋；不建空樓層，每一層都有人、有事、有進展。</p><div style="height:12px;background:#24104d;border:1px solid #6d4fc2;border-radius:999px;overflow:hidden"><div style="width:6%;height:100%;background:linear-gradient(90deg,#7b3ff2,#ffd97a)"></div></div></section>
+<section class="panel" data-sync="20261218-29間辦公室-魚缸養成"><h2>今日最重要・晨報三行速讀</h2>
+<ul><li>總部已完成每人一間辦公室，共 29 間；建模高度統一，董事長最高、姬紫月與小醫仙次之、其他成員同高。</li>
+<li>最新建置四項已上線：海巡情報七日回顧簿、提案對齊長期目標標記、除息小教室卡、總部大廳魚缸養成。</li>
+<li>異常項目可直接標記「已處理」，不再留著無法清除；即時營運資料只留在 Muse 營運版，公開備份站僅展示結構。</li></ul>
+<p>異常處理示範：<span id="anomalyState">有一項待確認</span> <button class="doneBtn" onclick="document.getElementById('anomalyState').textContent='已處理 ✓';this.remove()">標記已處理</button></p></section>
+<section class="panel"><h2>總部大廳魚缸養成</h2><div class="tank" aria-label="大廳魚缸，魚兒持續游動並在邊緣轉身">
+<div class="fish f1"></div><div class="fish f2"></div><div class="fish f3"></div>
+<span class="bubble" style="left:18%"></span><span class="bubble" style="left:55%;animation-delay:-2s"></span><span class="bubble" style="left:82%;animation-delay:-4s"></span></div>
+<p>魚兒持續游動、到邊緣自然轉身，不倒退游。養成進度只留在 Muse 營運版。</p></section>
+<section class="panel"><h2>最新建置（董事長批准）</h2><ul>
+<li>海巡情報七日回顧簿：回顧近七日海巡情報重點。</li>
+<li>提案對齊長期目標標記：提案清楚標示與長期目標的對齊關係。</li>
+<li>除息小教室卡：用小卡片說明除息觀念，研究參考、不是投資建議。</li>
+<li>總部大廳魚缸養成：大廳魚缸持續游動與轉身修正。</li></ul></section>
 <main id="floors"></main>
+<section class="panel"><h2>生態系入口</h2><ul>
+<li>史萊克英語學院：旅遊英文・口說練習</li><li>靈帆・心象指引所：易經・卡牌・紫微八字</li>
+<li>全球投資情報中心：全球市場・多空辯論・CIO 結論</li><li>健康小島養成：島主小醫仙照顧，私人健康資料只留在 Muse 營運版</li>
+<li>投資花園：每月投入・澆水養成，金額只留在 Muse 營運版</li><li>英語學院放學小劇場：一分鐘情境小劇場</li>
+<li>Frank AI 音樂王國：合法來源串流・電台・歌單</li><li>海巡情報中心：每日 21:30 巡邏，最多 10 則</li></ul></section>
 <section class="panel"><h2>投資研究與追蹤</h2>
 <p>市場與財務部負責追蹤市場、研究配置方向與檢視風險，適時提出調整策略，董事長批准才執行。私人投資金額、約定日期與帳戶資訊只留在 Muse 營運版，不放公開備份站。研究參考，不是投資建議。</p></section>
 <section class="panel"><h2>每日排程</h2><table><tr><th>時間</th><th>事項</th></tr>
 <tr><td>07:15</td><td>每日小優化</td></tr><tr><td>08:00</td><td>Gmail 摘要</td></tr><tr><td>09:00</td><td>金剛經／心經正能量</td></tr>
 <tr><td>10:00</td><td>每日十大重要事件</td></tr><tr><td>14:21</td><td>台股盤後回報</td></tr><tr><td>21:30</td><td>海巡情報中心巡邏</td></tr></table></section>
 
-<p class="note">此為備份展示版，營運版在 Muse。點任一辦公室可看資訊卡。更新：2026-12-17</p></div>
+<p class="note">此為備份展示版，營運版在 Muse。點任一辦公室可看資訊卡。更新：2026-12-18（29 間辦公室版）</p></div>
 <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="card"><h3 id="mt"></h3><p id="mr"></p><p id="md"></p><button class="close" onclick="closeCard()">關閉</button></div></div>
 <script>
 const stars=document.getElementById('stars');for(let i=0;i<90;i++){const s=document.createElement('i');s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*2.5)+'s';stars.appendChild(s)}
 const F=[
-{t:'6F 董事長專屬樓層',s:'董事長大辦公室置中・秘書與保鑣同層',leader:1,o:[
+{t:'6F 董事長專屬樓層',s:'王逸帆最大間置中・古薰兒、美杜莎各一間',leader:1,o:[
 ['秘書室・古薰兒','董事長秘書','staff4','協助董事長行程、待決事項與重要提醒，井井有條。'],
-['董事長辦公室','王逸帆・決策與批准','bossP boss','獨立專屬樓層的大辦公室，台北101落地窗與星空畫相伴。總部最高決策席，所有提案與重要決定都回到董事長這裡。'],
+['董事長辦公室','王逸帆・決策與批准','bossP boss','Q 版董事長建模居中：深藍黑金邊長袍西裝、玉佩摺扇、金塔徽。總部最高決策席，所有提案與重要決定都回到董事長這裡。'],
 ['保鑣室・美杜莎','董事長私人保鑣','staff1','守護董事長與總部安全，留意資安與異常訊號。']]},
-{t:'5F 執行長樓層',s:'兩間同等大小的執行長大辦公室',o:[
-['姬紫月執行長辦公室','策略・企劃・決策分析','ji','負責完善整個 Frank AI 運營總部，提出更新、新增、退役建議，董事長批准才執行。'],
-['小醫仙執行長辦公室','照顧・心靈・健康與生活','xiao','負責照顧所有團隊成員，關心健康、心靈與生活品質，溫柔提醒、陪伴前進。']]},
-{t:'4F 企劃總監',s:'企劃與治理樓層・諸葛亮後坐中間、郭嘉龐統前排左右',o:[
-['企劃部・諸葛亮','企劃總監','staff5','諸葛亮後坐辦公室正中間，郭嘉、龐統前排左右。主動提案總部更新、新增與退役，附理由、預期效果、風險與優先順序。'],
-['人力資源部・荀彧','員工名冊・績效・招聘','staff4','管理員工名冊、獎勵績效與招聘大廳；人事異動需董事長確認，不自行刪除資料。'],
-['資訊安全部・司馬懿','資安監測・權限盤點','staff1','監測網站與帳號安全、盤點權限，發現異常先提醒董事長，不自行更改權限。']]},
-{t:'3F 行政總監',s:'營運部門',o:[
-['行政部・蔣琬','行政總監','staff2','統籌行政事務、流程與總部日常營運支援。'],
-['晨間情報部・賈詡','每日情報整理','staff1','整理 Gmail 摘要、十大事件與今日重點，來源與時間清楚標示。'],
-['市場與財務部・魯肅','市場・投資・財務追蹤','staff3','追蹤台股、ETF 配置與績效，適時提出調整策略，不下單、不付款。']]},
-{t:'2F 設計總監',s:'生活與創作部門',o:[
-['設計部・黃月英','設計總監・介面設計','staff4','負責總部介面、視覺與體驗，簡單明瞭、分層設計、手機優先。'],
-['生活與採購部・孫尚香','比價・採購研究','staff6','以 CP 值研究生活用品與價格，只整理結果，不自行購買。'],
-['旅行與行程部・徐庶','旅行規劃','staff2','追蹤旅行與行程，提醒重要日期，不自行訂房訂票。'],
-['健康與心靈部・華佗','健康紀錄・心靈照顧','xiao','健康與心靈照顧據點；小醫仙送上一束花：「照顧別人的人，也值得被照顧」。私人健康資料只留在營運版，不放公開備份站。'],
-['創作與對外部・曹植','內容創作・對外草稿','staff5','負責創作與對外內容草稿，發布前一律先經董事長批准。'],
-['創意空間研發部・劉曄','好玩又便利的空間研發','staff6','專門研究好玩又能帶來生活便利的空間，上網找靈感、自主研發提案，董事長批准才建。']]},
-{t:'1F 海巡總監',s:'生態系入口',o:[
-['海巡情報中心・曹操','每日 21:30 巡邏','staff1','蒐集有趣、爆紅、冷知識與暖心情報，最多 10 則，未查證標示待查證。'],
-['史萊克英語學院','旅遊英文・口說練習','staff3','Victoria 與五位老師陪董事長練旅遊英文，誠實標示功能限制。'],
-['靈帆・心象指引所・司馬徽','易經・卡牌・紫微八字','ji','心靈探索與指引，先呈現原始結果，再給理性建議。'],
-['全球投資情報中心・陸遜','全球市場・多空辯論・CIO','staff5','以免費官方資料做全球投資研究、資產配置與風險檢視，不下單。'],
-['健康小島入口・島主小醫仙','量測紀錄・養島解鎖','xiao','小醫仙照顧的小島，紀錄健康量測讓小島長樹開花；私人健康資料只留在 Muse 營運版。'],
-['投資花園','每月投入・澆水養成','staff6','把每月定期投入變成澆水養植物，月底開花結算；金額與帳戶資訊只留在 Muse 營運版。'],
-['英語學院放學小劇場','一分鐘情境小劇場','staff3','五位老師輪流演出，選下一句台詞複習旅遊英文，演完收藏海報。']]}];
+{t:'5F 執行長樓層',s:'兩間同等大小的執行長大辦公室・建模次高',o:[
+['姬紫月執行長辦公室','策略・企劃・決策分析','ji tall2','負責完善整個 Frank AI 運營總部，提出更新、新增、退役建議，董事長批准才執行。'],
+['小醫仙執行長辦公室','照顧・心靈・健康與生活','xiao tall2','負責照顧所有團隊成員，關心健康、心靈與生活品質，溫柔提醒、陪伴前進。']]},
+{t:'4F 企劃樓層',s:'每人一間・共 5 間',o:[
+['諸葛亮辦公室','企劃總監','staff5','主動提案總部更新、新增與退役，附理由、預期效果、風險與優先順序。'],
+['龐統辦公室','企劃部','staff3','卷軸書房，協助企劃研究與提案。'],
+['郭嘉辦公室','企劃部','staff1','數據看板，協助分析與決策支援。'],
+['荀彧辦公室','人力資源部','staff4','管理員工名冊、獎勵績效與招聘；人事異動需董事長確認。'],
+['司馬懿辦公室','資訊安全部','staff1','監測網站與帳號安全、盤點權限，發現異常先提醒董事長。']]},
+{t:'3F 行政樓層',s:'每人一間・共 5 間',o:[
+['蔣琬辦公室','行政總監','staff2','統籌行政事務、流程與總部日常營運支援。'],
+['張昭辦公室','行政部','staff3','協助行政與營運支援。'],
+['賈詡辦公室','晨間情報部','staff1','整理每日情報與今日重點，來源與時間清楚標示。'],
+['魯肅辦公室','市場與財務部','staff3','追蹤市場與財務研究，適時提出調整策略，不下單、不付款。'],
+['糜竺辦公室','市場與財務部','staff6','協助財務追蹤與研究。']]},
+{t:'2F 設計與生活樓層',s:'每人一間・共 9 間',o:[
+['黃月英辦公室','設計總監','staff4','負責總部介面、視覺與體驗，簡單明瞭、分層設計、手機優先。'],
+['馬鈞辦公室','設計部','staff2','協助設計與介面製作。'],
+['孫尚香辦公室','生活與採購部','staff6','以 CP 值研究生活用品與價格，只整理結果，不自行購買。'],
+['徐庶辦公室','旅行與行程部','staff2','追蹤旅行與行程，提醒重要日期，不自行訂房訂票。'],
+['周瑜辦公室','旅行與行程部','staff5','協助旅行規劃與行程研究。'],
+['華佗辦公室','健康與心靈部','xiao','健康與心靈照顧據點。私人健康資料只留在營運版，不放公開備份站。'],
+['張仲景辦公室','健康與心靈部','staff2','協助健康照顧與提醒。'],
+['曹植辦公室','創作與對外部','staff5','負責創作與對外內容草稿，發布前一律先經董事長批准。'],
+['劉曄辦公室','創意空間研發部','staff6','研究好玩又便利的空間，提案經董事長批准才建。']]},
+{t:'1F 海巡與生態系樓層',s:'每人一間・共 5 間',o:[
+['曹操辦公室','海巡總監・海巡情報中心','staff1','蒐集有趣、爆紅、冷知識與暖心情報，最多 10 則，未查證標示待查證。'],
+['趙雲辦公室','海巡情報部','staff2','協助海巡情報整理。'],
+['司馬徽辦公室','靈帆・心象指引所','ji','心靈探索與指引，先呈現原始結果，再給理性建議。'],
+['陸遜辦公室','全球投資情報中心','staff5','以免費官方資料做全球投資研究與風險檢視，不下單。'],
+['健康小島入口・島主小醫仙','量測紀錄・養島解鎖','xiao','島主版小醫仙戴草帽、手持澆水壺照顧小島。私人健康資料只留在 Muse 營運版。']]}];
 const main=document.getElementById('floors');
 F.forEach(f=>{const sec=document.createElement('section');sec.className='floor';
 sec.innerHTML=`<h2>${f.t} <span>${f.s}</span></h2><div class="grid ${f.leader?'leader':''}"></div>`;
